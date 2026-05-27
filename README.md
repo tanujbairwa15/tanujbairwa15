@@ -1,16 +1,67 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Tanuj Bairwa</h1>
 
-<!--
-**tanujbairwa15/tanujbairwa15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Hackathon Developer • Building MVPs & Rapid Prototypes 🚀
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 💡 Passionate about building ideas into real projects
+- 🛠️ Exploring Full Stack Development, AI & Open Source
+- ⚡ Active in Hackathons & Team Collaborations
+- 📚 Currently improving development & problem-solving skills
+- 🎯 Focused on creating impactful and innovative solutions
+
+---
+
+## 🧠 Tech Stack
+
+### 💻 Languages
+- JavaScript
+- TypeScript
+- Python
+- C++
+- HTML
+- CSS
+
+### ⚙️ Frameworks & Tools
+- React
+- Next.js
+- Node.js
+- Tailwind CSS
+- Git & GitHub
+- Firebase
+- MongoDB
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Full Stack Development
+- AI Integrations
+- Scalable Web Applications
+- System Design
+
+---
+
+## 🤝 Let's Connect
+
+<p align="left">
+<a href="https://www.linkedin.com/in/tanuj-bairwa/?skipRedirect=true" target="blank">
+<img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="linkedin" height="40" width="40" />
+</a>
+</p>
+
+---
+
+## ⚡ Fun Fact
+
+> "Turning ideas into working prototypes."
+
+---
+
+<p align="center">
+Thanks for visiting my profile ⭐
+</p>
